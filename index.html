@@ -141,6 +141,28 @@
     }
 
 
+    .banner-wrap {
+      width: 100%;
+      margin: 22px auto 0;
+      padding: 0 16px;
+    }
+
+    .main-banner {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-width: 100%;
+      border-radius: 8px;
+      object-fit: contain;
+    }
+
+    @media (min-width: 768px) {
+      .banner-wrap {
+        margin-top: 30px;
+        padding: 0 28px;
+      }
+    }
+
     @supports (min-height: 100dvh) {
       body {
         min-height: 100dvh;
@@ -174,7 +196,17 @@
     </button>
   </header>
 
-  <main></main>
+  <main>
+    <section class="banner-wrap" aria-label="Banner utama XxOline">
+      <img
+        class="main-banner"
+        src="/assets/file_00000000df148211b6d4461faa57ea27.png"
+        alt="Banner utama XxOline"
+        fetchpriority="high"
+        decoding="async"
+      >
+    </section>
+  </main>
 
 
 </body>
