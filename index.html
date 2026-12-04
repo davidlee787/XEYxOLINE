@@ -9,210 +9,84 @@
   <style>
     *,
     *::before,
-    *::after {
-      box-sizing: border-box;
-    }
-
+    *::after { box-sizing: border-box; }
     html {
-      width: 100%;
-      min-height: 100%;
-      margin: 0;
-      background: #fff;
-      -webkit-text-size-adjust: 100%;
+      width: 100%; min-height: 100%; margin: 0;
+      background: #fff; -webkit-text-size-adjust: 100%;
     }
-
     body {
-      width: 100%;
-      min-width: 0;
-      min-height: 100vh;
-      min-height: 100svh;
-      margin: 0;
-      padding: 0;
-      overflow-x: hidden;
-      background: #fff;
+      width: 100%; min-width: 0; min-height: 100vh; min-height: 100svh;
+      margin: 0; padding: 0; overflow-x: hidden; background: #fff;
     }
-
     .header-box {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      width: 100%;
-      height: 72px;
-      padding: 0 22px;
+      display: flex; align-items: center; justify-content: space-between;
+      width: 100%; height: 72px; padding: 0 22px;
       background: #123b70;
-      box-shadow: 0 6px 0 #000000, 0 10px 14px rgba(0, 0, 0, 0.9);
+      box-shadow: 0 6px 0 #000, 0 10px 14px rgba(0,0,0,.9);
     }
-
     .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: #fff;
-      text-decoration: none;
-      white-space: nowrap;
+      display: inline-flex; align-items: center; gap: 10px;
+      color: #fff; text-decoration: none; white-space: nowrap;
     }
-
-    .brand-mark {
-      display: block;
-      width: 34px;
-      height: 34px;
-      flex: 0 0 34px;
-    }
-
+    .brand-mark { display: block; width: 34px; height: 34px; flex: 0 0 34px; }
     .brand-name {
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 21px;
-      line-height: 1;
-      font-weight: 700;
-      letter-spacing: 0.2px;
+      font-family: Arial, Helvetica, sans-serif; font-size: 21px;
+      line-height: 1; font-weight: 700; letter-spacing: .2px;
     }
-
     .profile-button {
-      display: grid;
-      place-items: center;
-      width: 40px;
-      height: 40px;
-      padding: 0;
-      border: 1.8px solid rgba(255, 255, 255, 0.9);
-      border-radius: 50%;
-      color: #fff;
-      background: transparent;
-      cursor: pointer;
-      flex: 0 0 40px;
+      display: grid; place-items: center; width: 40px; height: 40px;
+      padding: 0; border: 1.8px solid rgba(255,255,255,.9);
+      border-radius: 50%; color: #fff; background: transparent;
+      cursor: pointer; flex: 0 0 40px;
     }
-
-    .profile-button svg {
-      display: block;
-      width: 23px;
-      height: 23px;
-    }
-
-    .profile-button:focus-visible {
-      outline: 3px solid #fff;
-      outline-offset: 3px;
-    }
-
+    .profile-button svg { display: block; width: 23px; height: 23px; }
+    .profile-button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
     @media (min-width: 768px) {
-      .header-box {
-        height: 88px;
-        padding-left: 36px;
-      }
-
-      .brand {
-        gap: 12px;
-      }
-
-      .brand-mark {
-        width: 40px;
-        height: 40px;
-        flex-basis: 40px;
-      }
-
-      .brand-name {
-        font-size: 24px;
-      }
-
-      .profile-button {
-        width: 44px;
-        height: 44px;
-        flex-basis: 44px;
-      }
-
-      .profile-button svg {
-        width: 25px;
-        height: 25px;
-      }
+      .header-box { height: 88px; padding-left: 36px; }
+      .brand { gap: 12px; }
+      .brand-mark { width: 40px; height: 40px; flex-basis: 40px; }
+      .brand-name { font-size: 24px; }
+      .profile-button { width: 44px; height: 44px; flex-basis: 44px; }
+      .profile-button svg { width: 25px; height: 25px; }
     }
-
     @media (max-width: 360px) {
-      .header-box {
-        padding-left: 16px;
-      }
-
-      .brand-mark {
-        width: 30px;
-        height: 30px;
-        flex-basis: 30px;
-      }
-
-      .brand-name {
-        font-size: 19px;
-      }
+      .header-box { padding-left: 16px; }
+      .brand-mark { width: 30px; height: 30px; flex-basis: 30px; }
+      .brand-name { font-size: 19px; }
     }
-
-    .banner-wrap {
-      width: 100%;
-      margin: 22px auto 0;
-      padding: 0 16px;
-    }
-
+    .banner-wrap { width: 100%; margin: 22px auto 0; padding: 0 16px; }
     .main-banner {
-      display: block;
-      width: 100%;
-      height: auto;
-      max-width: 100%;
-      border-radius: 8px;
-      object-fit: contain;
+      display: block; width: 100%; height: auto; max-width: 100%;
+      border-radius: 8px; object-fit: contain;
     }
-
     .game-tag-wrap {
-      display: flex;
-      justify-content: flex-start;
-      width: 100%;
-      margin: 22px auto 0;
-      padding: 0 16px;
+      display: flex; justify-content: flex-start; width: 100%;
+      margin: 22px auto 0; padding: 0 16px;
     }
-
     .game-tag {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 92px;
-      min-height: 38px;
-      padding: 9px 20px;
-      border-radius: 10px;
-      background: #1769c2;
-      color: #fff;
-      box-shadow: 0 5px 0 #000, 0 7px 10px rgba(0, 0, 0, 0.22);
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 14px;
-      font-weight: 800;
-      letter-spacing: 1.4px;
-      line-height: 1;
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 92px; min-height: 38px; padding: 9px 20px;
+      border-radius: 10px; background: #1769c2; color: #fff;
+      box-shadow: 0 5px 0 #000, 0 7px 10px rgba(0,0,0,.22);
+      font-family: Arial, Helvetica, sans-serif; font-size: 14px;
+      font-weight: 800; letter-spacing: 1.4px; line-height: 1;
     }
-
     @media (min-width: 768px) {
-      .banner-wrap {
-        margin-top: 30px;
-        padding: 0 28px;
-      }
-
-      .game-tag-wrap {
-        margin-top: 26px;
-        padding: 0 28px;
-      }
+      .banner-wrap { margin-top: 30px; padding: 0 28px; }
+      .game-tag-wrap { margin-top: 26px; padding: 0 28px; }
     }
-
-    @supports (min-height: 100dvh) {
-      body {
-        min-height: 100dvh;
-      }
-    }
+    @supports (min-height: 100dvh) { body { min-height: 100dvh; } }
   </style>
 </head>
 <body>
   <header class="header-box" aria-label="Header">
     <a class="brand" href="/" aria-label="XxOline">
       <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="Logo dadu">
-        <path d="M13.2 5.8 36.8 11.5a4 4 0 0 1 3 3.9v19.1a4 4 0 0 1-3 3.9l-23.6 5.7a4 4 0 0 1-4.9-3.9V9.7a4 4 0 0 1 4.9-3.9Z"
-          fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"/>
-        <path d="m8.8 10.1 23.6 5.7a4 4 0 0 1 3 3.9v19.1"
-          fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity=".72"/>
+        <path d="M13.2 5.8 36.8 11.5a4 4 0 0 1 3 3.9v19.1a4 4 0 0 1-3 3.9l-23.6 5.7a4 4 0 0 1-4.9-3.9V9.7a4 4 0 0 1 4.9-3.9Z" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"/>
+        <path d="m8.8 10.1 23.6 5.7a4 4 0 0 1 3 3.9v19.1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" opacity=".72"/>
         <g fill="currentColor">
-          <circle cx="16" cy="16" r="2.5"/>
-          <circle cx="29" cy="19" r="2.5"/>
-          <circle cx="16" cy="31" r="2.5"/>
-          <circle cx="29" cy="34" r="2.5"/>
+          <circle cx="16" cy="16" r="2.5"/><circle cx="29" cy="19" r="2.5"/>
+          <circle cx="16" cy="31" r="2.5"/><circle cx="29" cy="34" r="2.5"/>
         </g>
       </svg>
       <span class="brand-name">XxOline</span>
@@ -220,24 +94,16 @@
     <button class="profile-button" type="button" aria-label="Profil">
       <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
         <circle cx="12" cy="8" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/>
-        <path d="M5.3 20c.5-3.6 3.1-5.7 6.7-5.7s6.2 2.1 6.7 5.7"
-          fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M5.3 20c.5-3.6 3.1-5.7 6.7-5.7s6.2 2.1 6.7 5.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
       </svg>
     </button>
   </header>
-
   <main>
     <section class="banner-wrap" aria-label="Banner utama XxOline">
-      <img
-        class="main-banner"
-        src="/assets/file_00000000df148211b6d4461faa57ea27.png"
-        alt="Banner utama XxOline"
-        fetchpriority="high"
-        decoding="async"
-      >
+      <img class="main-banner" src="/assets/file_00000000df148211b6d4461faa57ea27.png" alt="Banner utama XxOline" fetchpriority="high" decoding="async">
     </section>
     <section class="game-tag-wrap" aria-label="Kategori">
-      <div class="game-tag">GAME</div>
+      <div class="game-tag">GAME :</div>
     </section>
   </main>
 </body>
