@@ -140,10 +140,9 @@
       }
     }
 
-
     .banner-wrap {
-      width: 100%;
-      margin: 22px auto 0;
+      width: min(100%, 800px);
+      margin: 20px auto 0;
       padding: 0 16px;
     }
 
@@ -152,14 +151,28 @@
       width: 100%;
       height: auto;
       max-width: 100%;
-      border-radius: 8px;
+      max-height: 220px;
+      margin: 0 auto;
+      border-radius: 9px;
       object-fit: contain;
+      object-position: center;
+    }
+
+    @media (max-width: 480px) {
+      .banner-wrap {
+        margin-top: 16px;
+        padding: 0 14px;
+      }
+
+      .main-banner {
+        max-height: 170px;
+        border-radius: 7px;
+      }
     }
 
     @media (min-width: 768px) {
       .banner-wrap {
-        margin-top: 30px;
-        padding: 0 28px;
+        margin-top: 24px;
       }
     }
 
@@ -207,7 +220,5 @@
       >
     </section>
   </main>
-
-
 </body>
 </html>
