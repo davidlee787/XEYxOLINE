@@ -75,6 +75,17 @@
       .banner-wrap { margin-top: 30px; padding: 0 28px; }
       .game-tag-wrap { margin-top: 26px; padding: 0 28px; }\n      .wide-blue-box-wrap { margin-top: 26px; padding: 0 28px; }
     }
+    .wide-blue-box-wrap {
+      width: 100%; margin: 22px auto 0; padding: 0 16px;
+    }
+    .wide-blue-box {
+      width: 100%; min-height: 104px; border-radius: 12px;
+      background: #1769c2;
+      box-shadow: 0 7px 0 #000, 0 10px 16px rgba(0,0,0,.28);
+    }
+    @media (min-width: 768px) {
+      .wide-blue-box { min-height: 124px; }
+    }
     @supports (min-height: 100dvh) { body { min-height: 100dvh; } }
   </style>
 </head>
@@ -104,6 +115,9 @@
     </section>
     <section class="game-tag-wrap" aria-label="Kategori">
       <div class="game-tag">GAME :</div>
+    </section>
+    <section class="wide-blue-box-wrap" aria-label="Panel biru">
+      <div class="wide-blue-box" aria-hidden="true"></div>
     </section>
   </main>
 </body>
