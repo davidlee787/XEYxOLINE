@@ -80,13 +80,13 @@
     }
     .wide-blue-box {
       display: flex; align-items: center; justify-content: center;
-      width: 100%; min-height: 104px; padding: 8px 12px; border-radius: 12px;
+      width: 100%; min-height: 0; padding: 6px 8px; border-radius: 12px;
       overflow: hidden; background: #1769c2;
       box-shadow: 0 7px 0 #000, 0 10px 16px rgba(0,0,0,.28);
     }
-    .wide-blue-box img { display: block; width: 100%; max-width: 480px; height: auto; max-height: 100px; object-fit: contain; }
+    .wide-blue-box img { display: block; width: 100%; max-width: 760px; height: auto; max-height: none; margin: 0 auto; object-fit: contain; }
     @media (min-width: 768px) {
-      .wide-blue-box { min-height: 124px; }
+      .wide-blue-box { min-height: 0; }
     }
     @supports (min-height: 100dvh) { body { min-height: 100dvh; } }
   </style>
