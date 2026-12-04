@@ -15,14 +15,46 @@
 .profile-button{display:grid;place-items:center;width:40px;height:40px;padding:0;border:1.8px solid rgba(255,255,255,.9);border-radius:50%;color:#fff;background:transparent;cursor:pointer;flex:0 0 40px}
 .profile-button svg{display:block;width:23px;height:23px}
 .profile-button:focus-visible,.back:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.wrap{width:min(920px,calc(100% - 32px));margin:34px auto}.nav{display:flex;justify-content:center;margin-bottom:26px}.pill{display:flex;gap:6px;padding:6px;border:1px solid #123b7026;border-radius:30px;background:#ffffffb8;backdrop-filter:blur(16px);box-shadow:0 8px 24px #123b7018}.pill a{padding:12px 20px;border-radius:24px;text-decoration:none;color:#123b70;font-size:14px;font-weight:700}.pill a.active{background:#1769c2;color:white}
+.wrap{width:min(1000px,calc(100% - 32px));margin:30px auto 60px}
+.nav{display:flex;justify-content:center;margin-bottom:28px}
+.pill{display:flex;gap:5px;padding:6px;border:1px solid rgba(18,59,112,.16);border-radius:999px;background:rgba(255,255,255,.82);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(18,59,112,.12);backdrop-filter:blur(18px) saturate(160%)}
+.pill a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 22px;border-radius:999px;text-decoration:none;color:#123b70;font-size:14px;font-weight:700;transition:.2s}
+.pill a:hover{background:#123b7010}.pill a.active{background:#1769c2;color:white;box-shadow:0 2px 8px #0002}
+.intro{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:24px;min-height:210px;margin-bottom:24px;padding:clamp(24px,5vw,42px);border-radius:26px;color:#fff;background:linear-gradient(115deg,#103464 0%,#1769c2 58%,#54a8f1 100%);box-shadow:0 16px 36px rgba(18,59,112,.2)}
+.intro:before,.intro:after{content:"";position:absolute;z-index:-1;border:1px solid #ffffff38;border-radius:50%}
+.intro:before{width:270px;height:270px;right:8%;top:-150px;box-shadow:0 0 0 28px #ffffff0c,0 0 0 58px #ffffff09}
+.intro:after{width:130px;height:130px;right:25%;bottom:-100px;background:#ffffff0c}
+.intro-copy{position:relative;z-index:1}.intro-kicker{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid #ffffff55;border-radius:30px;background:#ffffff18;font-size:11px;font-weight:800;letter-spacing:1.7px}
+.intro h1{margin:15px 0 9px;font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-1px;color:#fff}
+.intro p{max-width:490px;margin:0;color:#e5f2ff;font-size:14px;line-height:1.7}
+.dice-art{justify-self:center;display:grid;place-items:center;width:130px;height:130px;border:1px solid #ffffff55;border-radius:34px;background:linear-gradient(145deg,#ffffff3a,#ffffff0c);box-shadow:inset 0 1px 0 #ffffff70,0 18px 35px #09264d40;transform:rotate(8deg);font-size:66px}
+.card{background:#fff;border:1px solid #e4edf7;box-shadow:0 14px 40px rgba(18,59,112,.09)}
+.section-heading{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.section-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:#eaf4ff;color:#1769c2;font-size:20px}
+.section-heading h2{margin:0;font-size:20px;color:#123b70}.section-heading p{margin:4px 0 0;color:#71869e;font-size:12px}
+.stat-label{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase}
+.balance{position:relative;overflow:hidden;padding:22px 24px;border-radius:20px;color:white;background:linear-gradient(115deg,#123b70,#1769c2 65%,#2587df);box-shadow:0 12px 26px #1769c22b}
+.balance:after{content:"✦";position:absolute;right:26px;top:3px;font-size:76px;color:#ffffff18;transform:rotate(15deg)}
+.balance strong{font-size:clamp(30px,6vw,40px);letter-spacing:.2px}
+form{gap:18px;margin-top:26px}
+label{font-size:13px;font-weight:700;color:#244b76}
+input{padding:15px 16px;border:1px solid #d5e2ef;border-radius:13px;background:#fbfdff;transition:border .2s,box-shadow .2s}
+input:focus{border-color:#2587df;box-shadow:0 0 0 4px #2587df18}
+button{border-radius:13px;padding:16px 20px;background:linear-gradient(110deg,#1769c2,#2587df);box-shadow:0 5px 0 #0d3d70,0 9px 18px #1769c226;transition:transform .2s,filter .2s}
+button:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.hint{padding:12px 14px;border-radius:12px;background:#f4f8fd;color:#6b8199}
+.history{margin-top:32px;padding-top:22px;border-top:1px solid #e7eef6}
+.history h2{margin:0 0 10px;font-size:19px;color:#123b70}
+.row{align-items:center;padding:15px 4px;border-bottom:1px solid #edf2f8}
+.row strong{color:#16734a}
+
 .card{position:relative;overflow:hidden;padding:clamp(22px,5vw,42px);border:1px solid #ffffffd9;border-radius:26px;background:#ffffffb8;backdrop-filter:blur(20px);box-shadow:0 18px 50px #123b7020}
 .eyebrow{font-size:12px;letter-spacing:3px;font-weight:800;color:#287ac5}.title{margin:9px 0 8px;font-size:clamp(30px,6vw,46px);color:#123b70}.sub{margin:0 0 28px;color:#54708f;line-height:1.6}
 .balance{padding:20px 22px;border-radius:18px;color:white;background:linear-gradient(120deg,#123b70,#2587df);box-shadow:0 10px 24px #1769c233}.balance small{opacity:.85}.balance strong{display:block;font-size:clamp(28px,6vw,38px);margin-top:8px}
 form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}.field{display:flex;flex-direction:column;gap:8px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:700}input{width:100%;padding:15px;border:1px solid #b9cee4;border-radius:12px;background:#fff;color:#123b70;font-size:16px;outline:none}input:focus{border-color:#2587df;box-shadow:0 0 0 3px #2587df20}
 button{border:0;border-radius:12px;padding:15px 20px;background:#1769c2;color:white;font-size:15px;font-weight:800;cursor:pointer;box-shadow:0 5px 0 #0d3d70}button:hover{background:#0f58a8}.hint{font-size:12px;color:#69809a;line-height:1.5;margin:18px 0 0}
 .history{margin-top:28px}.history h2{font-size:18px}.row{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #dce8f4;font-size:14px}.empty{color:#7a8fa8;font-size:14px;padding:12px 0}
-@media(min-width:768px){.header-box{min-height:88px;padding:0 36px}.brand{gap:12px}.brand-mark{width:40px;height:40px;flex-basis:40px}.brand-name{font-size:24px}.profile-button{width:44px;height:44px;flex-basis:44px}.profile-button svg{width:25px;height:25px}}\n@media(max-width:600px){.header-box{min-height:64px;gap:8px;padding:10px 14px}.brand{gap:7px}.brand-mark{width:30px;height:30px;flex-basis:30px}.brand-name{font-size:19px}.header-actions{gap:8px}.back{padding:10px 12px;font-size:11px;letter-spacing:.4px}.profile-button{width:36px;height:36px;flex-basis:36px}.wrap{margin:22px auto}.pill a{padding:11px 14px;font-size:13px}form{grid-template-columns:1fr}.field.full{grid-column:auto}}
+@media(min-width:768px){.header-box{min-height:88px;padding:0 36px}.brand{gap:12px}.brand-mark{width:40px;height:40px;flex-basis:40px}.brand-name{font-size:24px}.profile-button{width:44px;height:44px;flex-basis:44px}.profile-button svg{width:25px;height:25px}}\n@media(max-width:600px){.header-box{min-height:64px;gap:8px;padding:10px 14px}.brand{gap:7px}.brand-mark{width:30px;height:30px;flex-basis:30px}.brand-name{font-size:19px}.header-actions{gap:8px}.back{padding:10px 12px;font-size:11px;letter-spacing:.4px}.profile-button{width:36px;height:36px;flex-basis:36px}.wrap{margin:20px auto 42px}.pill{width:min(100%,420px);justify-content:space-between}.pill a{flex:1;padding:11px 9px;font-size:12px}.intro{grid-template-columns:1fr;min-height:0;gap:18px;padding:25px 22px}.dice-art{position:absolute;right:20px;bottom:22px;width:74px;height:74px;border-radius:22px;font-size:38px;opacity:.88}.intro p{max-width:72%}.card{padding:22px 18px}form{grid-template-columns:1fr}.field.full{grid-column:auto}.section-heading h2{font-size:18px}}
 </style></head>
 <body>
 <header class="header-box" aria-label="Header">
@@ -37,17 +69,22 @@ button{border:0;border-radius:12px;padding:15px 20px;background:#1769c2;color:wh
 </header>
 <main class="wrap">
 <nav class="nav"><div class="pill"><a href="index.html">Utama</a><a class="active" href="deposit.html" aria-current="page">Deposit</a><a href="withdraw.html">Withdraw</a></div></nav>
+<section class="intro" aria-label="Pengantar tabungan">
+<div class="intro-copy"><span class="intro-kicker">✦ RUANG TABUNGAN PRIBADI</span>
+<h1>Mulai langkah baik,<br>sisihkan hari ini.</h1>
+<p>Catat tabunganmu dengan rapi, pantau saldo, dan rayakan setiap kemajuan kecil.</p></div>
+<div class="dice-art" aria-hidden="true">🎲</div>
+</section>
 <section class="card">
-<div class="eyebrow">RUANG TABUNGAN PRIBADI</div><h1 class="title">Deposit Tabungan</h1>
-<p class="sub">Catat uang yang kamu sisihkan dan pantau perkembangan saldo tabunganmu.</p>
-<div class="balance"><small>Saldo tabungan tercatat di perangkat ini</small><strong id="balance">Rp0</strong></div>
+<div class="section-heading"><span class="section-icon">＋</span><div><h2>Tambah catatan tabungan</h2><p>Masukkan jumlah yang ingin kamu catat.</p></div></div>
+<div class="balance"><div class="stat-label">◈ Saldo tabungan tercatat</div><strong id="balance">Rp0</strong></div>
 <form id="form">
 <div class="field"><label for="amount">Nominal tabungan (Rp)</label><input id="amount" type="number" min="1" step="1" placeholder="Contoh: 50000" required></div>
 <div class="field"><label for="date">Tanggal menabung</label><input id="date" type="date" required></div>
 <div class="field full"><label for="note">Catatan (opsional)</label><input id="note" type="text" maxlength="80" placeholder="Contoh: Uang saku disisihkan"></div>
 <div class="field full"><button type="submit">＋ Catat Tabungan</button></div>
 </form>
-<p class="hint">Ini hanya buku catatan pribadi yang tersimpan di browser perangkat ini. Tidak ada pembayaran, transfer, atau rekening yang terhubung.</p>
+<p class="hint">ⓘ Catatan ini tersimpan di browser perangkat ini saja. Tidak ada pembayaran, transfer, atau rekening yang terhubung.</p>
 <div class="history"><h2>Riwayat menabung</h2><div id="history" class="empty">Belum ada catatan tabungan.</div></div>
 </section></main>
 <script>
