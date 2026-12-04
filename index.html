@@ -18,21 +18,23 @@
     .brand { display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; white-space: nowrap; flex: 0 0 auto; }
     .brand-mark { display: block; width: 34px; height: 34px; flex: 0 0 34px; }
     .brand-name { font-family: Arial, Helvetica, sans-serif; font-size: 21px; line-height: 1; font-weight: 700; letter-spacing: .2px; }
+    .nav-wrap { display: flex; justify-content: center; width: 100%; padding: 20px 16px 0; }
     .glass-nav {
       display: flex; align-items: center; justify-content: center; gap: 5px; padding: 6px;
-      border: 1px solid rgba(255,255,255,.42); border-radius: 999px;
-      background: rgba(255,255,255,.16); box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 8px 24px rgba(0,0,0,.16);
+      border: 1px solid rgba(18,59,112,.16); border-radius: 999px;
+      background: rgba(255,255,255,.72); box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 8px 24px rgba(18,59,112,.12);
       -webkit-backdrop-filter: blur(18px) saturate(160%); backdrop-filter: blur(18px) saturate(160%);
     }
     .glass-nav a {
       display: inline-flex; align-items: center; justify-content: center; min-height: 38px; padding: 0 16px;
-      border: 1px solid transparent; border-radius: 999px; color: rgba(255,255,255,.88);
+      border: 1px solid transparent; border-radius: 999px; color: #123b70;
       font: 600 14px/1 Arial, Helvetica, sans-serif; text-decoration: none; white-space: nowrap;
       transition: background .2s ease, color .2s ease, transform .2s ease;
     }
-    .glass-nav a:hover { background: rgba(255,255,255,.14); color: #fff; }
-    .glass-nav a[aria-current="page"] { color: #123b70; background: rgba(255,255,255,.94); box-shadow: 0 2px 8px rgba(0,0,0,.12); }
-    .glass-nav a:focus-visible, .profile-button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    .glass-nav a:hover { background: rgba(18,59,112,.08); color: #123b70; }
+    .glass-nav a[aria-current="page"] { color: #fff; background: #1769c2; box-shadow: 0 2px 8px rgba(0,0,0,.16); }
+    .glass-nav a:focus-visible { outline: 3px solid #1769c2; outline-offset: 3px; }
+    .profile-button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
     .profile-button {
       display: grid; place-items: center; width: 40px; height: 40px; padding: 0;
       border: 1.8px solid rgba(255,255,255,.9); border-radius: 50%; color: #fff;
@@ -44,13 +46,15 @@
       .brand { gap: 12px; } .brand-mark { width: 40px; height: 40px; flex-basis: 40px; }
       .brand-name { font-size: 24px; } .profile-button { width: 44px; height: 44px; flex-basis: 44px; }
       .profile-button svg { width: 25px; height: 25px; }
+      .nav-wrap { padding-top: 24px; }
       .glass-nav { gap: 8px; padding: 7px; } .glass-nav a { min-height: 42px; padding: 0 22px; font-size: 15px; }
     }
     @media (max-width: 620px) {
-      .header-box { min-height: 122px; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 12px 16px 14px; }
+      .header-box { min-height: 64px; flex-wrap: nowrap; justify-content: space-between; gap: 10px; padding: 10px 16px; }
       .brand-mark { width: 30px; height: 30px; flex-basis: 30px; }
       .brand-name { font-size: 19px; }
-      .glass-nav { order: 3; width: 100%; justify-content: space-between; }
+      .nav-wrap { padding: 16px 12px 0; }
+      .glass-nav { width: min(100%, 420px); justify-content: space-between; }
       .glass-nav a { flex: 1 1 0; min-height: 36px; padding: 0 8px; font-size: 13px; }
       .profile-button { width: 38px; height: 38px; flex-basis: 38px; }
     }
@@ -82,11 +86,6 @@
       </svg>
       <span class="brand-name">XxOline</span>
     </a>
-    <nav class="glass-nav" aria-label="Navigasi utama">
-      <a href="#utama" aria-current="page">Utama</a>
-      <a href="#deposit">Deposit</a>
-      <a href="#withdraw">Withdraw</a>
-    </nav>
     <button class="profile-button" type="button" aria-label="Profil">
       <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
         <circle cx="12" cy="8" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/>
@@ -94,6 +93,13 @@
       </svg>
     </button>
   </header>
+  <div class="nav-wrap">
+    <nav class="glass-nav" aria-label="Navigasi utama">
+      <a href="#utama" aria-current="page">Utama</a>
+      <a href="#deposit">Deposit</a>
+      <a href="#withdraw">Withdraw</a>
+    </nav>
+  </div>
   <main id="utama">
     <section class="banner-wrap" aria-label="Banner utama XxOline">
       <img class="main-banner" src="/assets/file_00000000df148211b6d4461faa57ea27.png" alt="Banner utama XxOline" fetchpriority="high" decoding="async">
