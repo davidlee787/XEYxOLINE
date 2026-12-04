@@ -150,6 +150,8 @@
     }
 
     .prize-box {
+      position: relative;
+      overflow: hidden;
       display: flex;
       min-height: 142px;
       flex-direction: column;
@@ -161,6 +163,33 @@
       background: #0b1930;
       color: #fff;
       text-align: center;
+    }
+
+    .prize-orb {
+      position: absolute;
+      z-index: 0;
+      width: 23px;
+      height: 23px;
+      pointer-events: none;
+      filter: drop-shadow(0 3px 5px rgba(0, 0, 0, .45));
+    }
+
+    .prize-orb svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .orb-blue { top: 15px; left: 17px; width: 22px; height: 22px; }
+    .orb-green { top: 19px; right: 19px; width: 17px; height: 17px; }
+    .orb-red { bottom: 15px; left: 30px; width: 15px; height: 15px; }
+    .orb-yellow { right: 34px; bottom: 14px; width: 21px; height: 21px; }
+    .orb-purple { top: 50%; left: 8%; width: 11px; height: 11px; transform: translateY(-50%); }
+
+    .prize-label,
+    .prize-amount {
+      position: relative;
+      z-index: 1;
     }
 
     .prize-label {
@@ -234,6 +263,21 @@
   <main>
     <section class="prize-wrap" aria-label="Informasi hadiah">
       <div class="prize-box">
+        <span class="prize-orb orb-blue" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#2998ff"/><ellipse cx="8" cy="7" rx="3.4" ry="2" fill="#fff" opacity=".8"/><circle cx="16.5" cy="16.5" r="1.5" fill="#fff" opacity=".35"/></svg>
+        </span>
+        <span class="prize-orb orb-green" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#20d67a"/><ellipse cx="8" cy="7" rx="3.2" ry="1.8" fill="#fff" opacity=".8"/></svg>
+        </span>
+        <span class="prize-orb orb-red" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#ff4b59"/><ellipse cx="8" cy="7" rx="3.2" ry="1.8" fill="#fff" opacity=".8"/></svg>
+        </span>
+        <span class="prize-orb orb-yellow" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#ffc83d"/><ellipse cx="8" cy="7" rx="3.2" ry="1.8" fill="#fff" opacity=".85"/></svg>
+        </span>
+        <span class="prize-orb orb-purple" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#a78bfa"/><ellipse cx="8" cy="7" rx="3.2" ry="1.8" fill="#fff" opacity=".8"/></svg>
+        </span>
         <p class="prize-label">HADIAH :</p>
         <p class="prize-amount">1.000.000</p>
       </div>
