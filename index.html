@@ -145,9 +145,8 @@
       margin: 30px auto 0;
       padding: 3px;
       border-radius: 16px;
-      background: #ff1744;
-      animation: rgb-border 4s linear infinite;
-      box-shadow: 0 0 9px rgba(255, 23, 68, .75), 0 0 22px rgba(0, 0, 0, .16);
+      background: #35a7ff;
+      box-shadow: 0 0 10px rgba(53, 167, 255, .65), 0 0 24px rgba(22, 139, 255, .22);
     }
 
     .prize-box {
@@ -159,7 +158,7 @@
       gap: 10px;
       padding: 20px 14px;
       border-radius: 13px;
-      background: #0b1c34;
+      background: #0b1930;
       color: #fff;
       text-align: center;
     }
@@ -171,7 +170,7 @@
       line-height: 1.2;
       font-weight: 800;
       letter-spacing: 4px;
-      color: #dceaff;
+      color: #b8dfff;
     }
 
     .prize-amount {
@@ -182,22 +181,7 @@
       font-weight: 900;
       letter-spacing: 1px;
       color: #fff;
-      text-shadow: 0 0 8px rgba(255,255,255,.45), 0 0 18px rgba(70,170,255,.75);
-    }
-
-    @keyframes rgb-border {
-      0%, 100% {
-        background: #ff1744;
-        box-shadow: 0 0 9px rgba(255, 23, 68, .75), 0 0 22px rgba(255, 23, 68, .22);
-      }
-      33% {
-        background: #00e676;
-        box-shadow: 0 0 9px rgba(0, 230, 118, .75), 0 0 22px rgba(0, 230, 118, .22);
-      }
-      66% {
-        background: #2979ff;
-        box-shadow: 0 0 9px rgba(41, 121, 255, .8), 0 0 22px rgba(41, 121, 255, .25);
-      }
+      text-shadow: 0 0 8px rgba(255,255,255,.38), 0 0 18px rgba(22,139,255,.72);
     }
 
     @media (min-width: 768px) {
@@ -211,12 +195,6 @@
 
       .prize-label {
         font-size: 17px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .prize-wrap {
-        animation: none;
       }
     }
 
