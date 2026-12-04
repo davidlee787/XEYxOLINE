@@ -3,179 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071a33">
-  <meta name="description" content="XEYxOLINE — ruang digital dengan latar biru geometris.">
-  <title>XEYxOLINE</title>
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Latar putih polos.">
+  <title> </title>
   <style>
-    :root {
-      color-scheme: dark;
-      --ink: #071a33;
-      --blue: #123e78;
-      --electric: #4b9cff;
-      --ice: #b9d9f5;
-      --muted: #7896b8;
-    }
     * { box-sizing: border-box; }
-    html, body { min-height: 100%; margin: 0; }
-    body {
-      min-height: 100svh;
-      overflow: hidden;
-      display: grid;
-      place-items: center;
-      position: relative;
-      isolation: isolate;
-      background-color: var(--ink);
-      color: #edf5ff;
-      font-family: "Avenir Next", "Century Gothic", "Arial", sans-serif;
-    }
-
-    /* Latar solid: blueprint grid yang tipis dan teratur. */
-    .grid {
-      position: fixed;
-      inset: 0;
-      z-index: -3;
-      background-image:
-        linear-gradient(rgba(139, 184, 229, .075) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(139, 184, 229, .075) 1px, transparent 1px);
-      background-size: 64px 64px;
-      background-position: center;
-    }
-    .blueprint {
-      position: fixed;
-      inset: 0;
+    html, body {
       width: 100%;
-      height: 100%;
-      z-index: -2;
-      pointer-events: none;
-    }
-    .blueprint path, .blueprint circle, .blueprint rect {
-      vector-effect: non-scaling-stroke;
-    }
-    .blueprint .fine { stroke: #6da9e8; stroke-width: 1; opacity: .28; fill: none; }
-    .blueprint .bold { stroke: #397ec4; stroke-width: 2; opacity: .65; fill: none; }
-    .blueprint .dash { stroke: #76b8ff; stroke-width: 1.5; stroke-dasharray: 5 9; opacity: .65; fill: none; }
-    .blueprint .solid { fill: #103563; opacity: .8; }
-    .blueprint .accent { fill: #347bc2; opacity: .9; }
-
-    .frame {
-      position: fixed;
-      inset: 22px;
-      border: 1px solid rgba(139, 184, 229, .2);
-      pointer-events: none;
-      z-index: -1;
-    }
-    .frame::before, .frame::after {
-      content: "";
-      position: absolute;
-      width: 42px;
-      height: 42px;
-      border-color: #68a9ee;
-      border-style: solid;
-      opacity: .8;
-    }
-    .frame::before { top: -1px; left: -1px; border-width: 2px 0 0 2px; }
-    .frame::after { right: -1px; bottom: -1px; border-width: 0 2px 2px 0; }
-
-    main {
-      width: min(88vw, 760px);
-      text-align: center;
-      padding: 48px 24px;
-      position: relative;
-    }
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 24px;
-      color: #8dbce9;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: .34em;
-      text-transform: uppercase;
-    }
-    .eyebrow::before, .eyebrow::after {
-      content: "";
-      width: 28px;
-      height: 1px;
-      background: #4b8bc9;
-    }
-    h1 {
+      min-height: 100%;
       margin: 0;
-      font-size: clamp(38px, 8vw, 82px);
-      line-height: 1;
-      font-weight: 600;
-      letter-spacing: .12em;
+      background: #fff;
     }
-    .underline {
-      width: 72px;
-      height: 2px;
-      margin: 28px auto 22px;
-      background: #4b9cff;
-    }
-    p {
-      margin: 0 auto;
-      max-width: 420px;
-      color: #a9bfd9;
-      font-size: clamp(13px, 1.8vw, 15px);
-      line-height: 1.8;
-      letter-spacing: .025em;
-    }
-    .coordinates {
-      position: fixed;
-      bottom: 38px;
-      left: 50%;
-      transform: translateX(-50%);
-      color: #6584a7;
-      font-size: 9px;
-      letter-spacing: .24em;
-      white-space: nowrap;
-    }
-    @media (max-width: 520px) {
-      .frame { inset: 12px; }
-      .grid { background-size: 44px 44px; }
-      main { padding: 36px 12px; }
-      .eyebrow { letter-spacing: .24em; }
-      .coordinates { bottom: 25px; }
-    }
-    @media (prefers-reduced-motion: no-preference) {
-      main { animation: settle .7s ease-out both; }
-      @keyframes settle {
-        from { opacity: 0; transform: translateY(9px); }
-        to { opacity: 1; transform: translateY(0); }
-      }
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
     }
   </style>
 </head>
-<body>
-  <div class="grid" aria-hidden="true"></div>
-  <svg class="blueprint" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <path class="solid" d="M0 0H370L0 370Z"/>
-    <path class="solid" d="M1440 900H1080L1440 540Z"/>
-    <path class="fine" d="M-80 620L430 110M-30 680L480 170M20 740L540 220"/>
-    <path class="bold" d="M0 760L520 240"/>
-    <path class="dash" d="M-30 810L570 210"/>
-    <path class="fine" d="M1440 140L980 600M1440 200L1040 600M1440 260L1100 600"/>
-    <path class="bold" d="M1440 80L900 620"/>
-    <path class="dash" d="M1470 20L870 620"/>
-    <circle class="fine" cx="1160" cy="190" r="112"/>
-    <circle class="fine" cx="1160" cy="190" r="82"/>
-    <circle class="dash" cx="1160" cy="190" r="145"/>
-    <circle class="accent" cx="1160" cy="45" r="3"/>
-    <circle class="accent" cx="1015" cy="190" r="3"/>
-    <circle class="accent" cx="1305" cy="190" r="3"/>
-    <rect class="fine" x="120" y="690" width="150" height="100"/>
-    <path class="bold" d="M120 724H270M158 690V790M232 690V790"/>
-    <path class="dash" d="M120 815H320"/>
-    <path class="fine" d="M0 450H190M1250 450H1440M720 0V115M720 785V900"/>
-    <circle class="accent" cx="720" cy="450" r="2.5"/>
-  </svg>
-  <div class="frame" aria-hidden="true"></div>
-  <main>
-    <span class="eyebrow">Digital space</span>
-    <h1>XEYxOLINE</h1>
-    <div class="underline" aria-hidden="true"></div>
-    <p>Ruang digital dengan karakter biru, garis presisi, dan komposisi geometris yang tenang.</p>
-  </main>
-  <div class="coordinates" aria-hidden="true">EST. 2026&nbsp;&nbsp; / &nbsp;&nbsp;INDEPENDENT DIGITAL SPACE</div>
-</body>
+<body></body>
 </html>
