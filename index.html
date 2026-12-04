@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b49">
+  <meta name="description" content="Latar belakang website bernuansa biru dengan pola garis dekoratif.">
+  <title>XEYxOLINE — Blue Background</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --navy: #061638;
+      --blue: #0b3b91;
+      --cyan: #65d8ff;
+      --line: rgba(151, 205, 255, .25);
+    }
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; margin: 0; }
+    body {
+      min-height: 100vh;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #eef7ff;
+      background:
+        radial-gradient(ellipse at 18% 18%, rgba(35, 127, 255, .38), transparent 36%),
+        radial-gradient(ellipse at 82% 78%, rgba(0, 195, 255, .18), transparent 34%),
+        linear-gradient(135deg, #061638 0%, #0a2b68 48%, #061638 100%);
+      position: relative;
+    }
+    /* Pola garis tipis menyilang */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: -50%;
+      background:
+        repeating-linear-gradient(0deg, transparent 0 69px, var(--line) 70px 71px),
+        repeating-linear-gradient(90deg, transparent 0 69px, var(--line) 70px 71px);
+      transform: rotate(-12deg);
+      opacity: .45;
+      pointer-events: none;
+      mask-image: linear-gradient(to bottom, transparent, #000 25%, #000 75%, transparent);
+    }
+    /* Garis putus-putus dekoratif */
+    .dash {
+      position: fixed;
+      width: min(42vw, 520px);
+      border-top: 2px dashed rgba(133, 215, 255, .55);
+      transform: rotate(-28deg);
+      pointer-events: none;
+    }
+    .dash.one { top: 22%; left: -8%; }
+    .dash.two { right: -10%; bottom: 22%; transform: rotate(-28deg); }
+    .glow {
+      position: fixed;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      background: rgba(28, 137, 255, .18);
+      filter: blur(85px);
+      pointer-events: none;
+    }
+    .glow.a { top: -150px; right: 8%; }
+    .glow.b { bottom: -180px; left: 8%; }
+    main {
+      position: relative;
+      z-index: 1;
+      width: min(90%, 760px);
+      padding: 56px 28px;
+      text-align: center;
+      border: 1px solid rgba(164, 218, 255, .25);
+      border-radius: 26px;
+      background: rgba(4, 22, 55, .38);
+      box-shadow: 0 24px 90px rgba(0, 0, 0, .25), inset 0 1px rgba(255,255,255,.08);
+      backdrop-filter: blur(12px);
+    }
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 8px 14px;
+      border: 1px solid rgba(116, 209, 255, .4);
+      border-radius: 999px;
+      color: #a9e7ff;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .22em;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 8vw, 76px);
+      line-height: 1;
+      letter-spacing: .08em;
+      text-shadow: 0 0 34px rgba(80, 190, 255, .3);
+    }
+    p {
+      max-width: 510px;
+      margin: 22px auto 0;
+      color: #c4dcf8;
+      font-size: clamp(14px, 2vw, 17px);
+      line-height: 1.8;
+    }
+    .rule {
+      width: 110px;
+      margin: 28px auto 0;
+      border: 0;
+      border-top: 2px dashed var(--cyan);
+      opacity: .8;
+    }
+    @media (max-width: 520px) {
+      main { padding: 44px 20px; }
+      .dash { width: 60vw; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      main { animation: appear .8s ease-out both; }
+      @keyframes appear {
+        from { opacity: 0; transform: translateY(12px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="glow a"></div>
+  <div class="glow b"></div>
+  <div class="dash one"></div>
+  <div class="dash two"></div>
+  <main>
+    <span class="eyebrow">DIGITAL SPACE</span>
+    <h1>XEYxOLINE</h1>
+    <hr class="rule">
+    <p>Latar belakang biru dengan perpaduan gradasi, pola garis geometris, dan aksen garis putus-putus.</p>
+  </main>
+</body>
+</html>
