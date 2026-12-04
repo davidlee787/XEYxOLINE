@@ -140,6 +140,86 @@
       }
     }
 
+    .prize-wrap {
+      width: min(100% - 36px, 1120px);
+      margin: 30px auto 0;
+      padding: 3px;
+      border-radius: 16px;
+      background: #ff1744;
+      animation: rgb-border 4s linear infinite;
+      box-shadow: 0 0 9px rgba(255, 23, 68, .75), 0 0 22px rgba(0, 0, 0, .16);
+    }
+
+    .prize-box {
+      display: flex;
+      min-height: 142px;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 20px 14px;
+      border-radius: 13px;
+      background: #0b1c34;
+      color: #fff;
+      text-align: center;
+    }
+
+    .prize-label {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 15px;
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: 4px;
+      color: #dceaff;
+    }
+
+    .prize-amount {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: clamp(30px, 7vw, 48px);
+      line-height: 1;
+      font-weight: 900;
+      letter-spacing: 1px;
+      color: #fff;
+      text-shadow: 0 0 8px rgba(255,255,255,.45), 0 0 18px rgba(70,170,255,.75);
+    }
+
+    @keyframes rgb-border {
+      0%, 100% {
+        background: #ff1744;
+        box-shadow: 0 0 9px rgba(255, 23, 68, .75), 0 0 22px rgba(255, 23, 68, .22);
+      }
+      33% {
+        background: #00e676;
+        box-shadow: 0 0 9px rgba(0, 230, 118, .75), 0 0 22px rgba(0, 230, 118, .22);
+      }
+      66% {
+        background: #2979ff;
+        box-shadow: 0 0 9px rgba(41, 121, 255, .8), 0 0 22px rgba(41, 121, 255, .25);
+      }
+    }
+
+    @media (min-width: 768px) {
+      .prize-wrap {
+        margin-top: 38px;
+      }
+
+      .prize-box {
+        min-height: 166px;
+      }
+
+      .prize-label {
+        font-size: 17px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .prize-wrap {
+        animation: none;
+      }
+    }
+
     @supports (min-height: 100dvh) {
       body {
         min-height: 100dvh;
@@ -172,5 +252,14 @@
       </svg>
     </button>
   </header>
+
+  <main>
+    <section class="prize-wrap" aria-label="Informasi hadiah">
+      <div class="prize-box">
+        <p class="prize-label">HADIAH :</p>
+        <p class="prize-amount">1.000.000</p>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
